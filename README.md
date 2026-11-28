@@ -1,6 +1,6 @@
 # 💬 青春恋爱导师 · Love Mentor Skill
 
-> 一个面向学生群体的 AI 恋爱咨询技能，适用于 Antigravity（AGY）平台。
+> 一个面向学生群体的 AI 恋爱咨询技能 / System Prompt，适用于任意支持自定义系统提示词的 AI Agent（ChatGPT、Claude、Gemini、Qwen、Antigravity、本地模型等）。
 
 ---
 
@@ -35,18 +35,17 @@
 
 ## 安装使用
 
-本技能适用于 [Antigravity](https://antigravity.dev) 平台。
+### 方式一：作为通用 System Prompt 使用（推荐）
 
-1. 将 `love-mentor/SKILL.md` 放入你的 Antigravity 技能目录：
-   ```
-   ~/.gemini/antigravity/skills/love-mentor/SKILL.md
-   ```
-   或项目根目录下的：
-   ```
-   .antigravity/skills/love-mentor/SKILL.md
-   ```
+直接复制 [`SKILL.md`](SKILL.md) 的内容，粘贴到任意 AI 平台的系统提示词 / 自定义指令中：
+- **ChatGPT**：Custom Instructions 或 Custom GPT 的 Instructions
+- **Claude**：Project Instructions 或 System Prompt
+- **Gemini / Qwen / 开源模型 / Dify / Coze**：Agent 的 System Prompt
 
-2. 在对话中触发：咨询相关情感问题时，AGY 会自动加载此技能。
+### 方式二：在 Antigravity（AGY）等支持 Skill 目录的平台中使用
+
+1. 将 `love-mentor/SKILL.md` 放入技能目录（如 `~/.gemini/antigravity/skills/love-mentor/SKILL.md` 或项目根目录下的 `.antigravity/skills/love-mentor/SKILL.md`）。
+2. 在对话中咨询相关情感问题时加载使用。
 
 ---
 
@@ -83,6 +82,7 @@
 
 | 版本 | 说明 |
 |------|------|
+| v1.4.0 | 改为通用 Agent System Prompt 格式，移除平台专属工具调用依赖 |
 | v1.3.0 | 增加适用范围说明、心理援助热线、反操控条款细化、输出规范补充 |
 | v1.2.x | 渐进式提问原则、分年级场景库 |
 | v1.0.0 | 初始版本 |
